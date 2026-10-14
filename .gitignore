@@ -1,0 +1,4 @@
+node_modules/
+state.json
+public/photos/*
+!public/photos/README.txt
