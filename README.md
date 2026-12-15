@@ -56,3 +56,13 @@ Others on the same Wi-Fi open `http://<your-computer-IP>:3000`. For people over 
 ## Customize
 
 Edit `data.js` to change players (name, role, country, rating, set) and the franchises. Ratings are illustrative sample data.
+
+## 📸 Project Screenshots
+
+![Home Page](screenshots/admin_login.png)
+
+![Live Auction](screenshots/auction.png)
+
+![Player Management](screenshots/players.png)
+
+![Team Dashboard](screenshots/dashboard.png)
