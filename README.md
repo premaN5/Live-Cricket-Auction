@@ -61,8 +61,8 @@ Edit `data.js` to change players (name, role, country, rating, set) and the fran
 
 ![Home Page](screenshots/admin_login.png)
 
-![Live Auction](screenshots/auction.png)
+![Live Auction](screenshots/homepage.png)
 
-![Player Management](screenshots/players.png)
+![Player Management](screenshots/player.png)
 
-![Team Dashboard](screenshots/dashboard.png)
+![Team Dashboard](screenshots/player_sold.png)
